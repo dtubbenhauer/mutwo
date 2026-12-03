@@ -116,7 +116,7 @@ The suggested citation is:
 }
 ```
 
-### Near-Steinberg computation
+## Near-Steinberg computation
 
 Tom Goertzen computed the next Kazhdan–Lusztig coefficient in the near-Steinberg family. The exact value is $\mu_5 = 3{,}503{,}397{,}008$ in affine type $\widetilde A_{10}$, following $\mu_4 = 36{,}672$.
 
